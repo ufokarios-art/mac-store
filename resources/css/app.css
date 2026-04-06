@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	/* Import a neutral sans font from Google Fonts */
+	@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+	:root {
+		--brand-500: #111827; /* black-ish */
+		--accent-500: #1f2937; /* dark gray */
+		--muted-500: #6b7280;
+	}
+
+	body {
+		font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+		color: var(--brand-500);
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+}
+
+@layer components {
+	.hero-hero {
+		/* Hotlink Unsplash hero image (free to use per Unsplash license). */
+		background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.15)), url('https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=1600&q=80&sat=-20');
+		background-size: cover;
+		background-position: center;
+	}
+
+	.product-card {
+		transition: transform .18s ease, box-shadow .18s ease;
+	}
+	.product-card:hover {
+		transform: translateY(-6px);
+		box-shadow: 0 10px 30px rgba(15,23,42,0.12);
+	}
+}
+
+@layer utilities {
+	.text-brand { color: var(--brand-500); }
+}
+
